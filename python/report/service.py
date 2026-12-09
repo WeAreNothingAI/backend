@@ -1,7 +1,7 @@
 import os
 from fastapi import FastAPI, Body, HTTPException
 from pydantic import BaseModel
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from fastapi.middleware.cors import CORSMiddleware
 from openai import OpenAI
 import uuid

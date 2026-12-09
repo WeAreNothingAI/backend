@@ -5,7 +5,7 @@ import subprocess
 import boto3
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from openai import OpenAI
 from docx import Document
 
